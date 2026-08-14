@@ -1,0 +1,54 @@
+{
+  "weekOf": "Semaine du 17 Août",
+  "schedule": [
+    {
+      "id": 1,
+      "day": "Lundi",
+      "time": "20:00 - 23:00",
+      "game": "Zizi",
+      "isStreaming": true
+    },
+    {
+      "id": 2,
+      "day": "Mardi",
+      "time": "Off",
+      "game": "Repos",
+      "isStreaming": false
+    },
+    {
+      "id": 3,
+      "day": "Mercredi",
+      "time": "14:00 - 18:00",
+      "game": "League of Legends",
+      "isStreaming": true
+    },
+    {
+      "id": 4,
+      "day": "Jeudi",
+      "time": "21:00 - 00:00",
+      "game": "EA Sports FC 26",
+      "isStreaming": true
+    },
+    {
+      "id": 5,
+      "day": "Vendredi",
+      "time": "20:00 - 02:00",
+      "game": "Apex Legends",
+      "isStreaming": true
+    },
+    {
+      "id": 6,
+      "day": "Samedi",
+      "time": "Off",
+      "game": "Repos",
+      "isStreaming": false
+    },
+    {
+      "id": 7,
+      "day": "Dimanche",
+      "time": "18:00 - 22:00",
+      "game": "League of Legends",
+      "isStreaming": true
+    }
+  ]
+}
